@@ -1,0 +1,179 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e6]:
+      - list [ref=e9]:
+        - listitem [ref=e10]:
+          - link "assistant-ui" [ref=e11] [cursor=pointer]:
+            - /url: https://assistant-ui.com
+            - img [ref=e13]
+            - generic [ref=e17]: assistant-ui
+      - generic [ref=e19]:
+        - button "New Thread" [ref=e20]:
+          - img
+          - text: New Thread
+        - generic [ref=e76]:
+          - button "Solicitação de Nome e E-mail para Iniciar o Atendimento" [ref=e77]:
+            - generic [ref=e78]: Solicitação de Nome e E-mail para Iniciar o Atendimento
+          - button "More options" [ref=e79]:
+            - img
+            - generic [ref=e80]: More options
+        - generic [ref=e81]:
+          - button "Cumprimento do usuário e pergunta de atendimento ao cliente" [active] [ref=e82]:
+            - generic [ref=e83]: Cumprimento do usuário e pergunta de atendimento ao cliente
+          - button "More options" [ref=e84]:
+            - img
+            - generic [ref=e85]: More options
+        - generic [ref=e86]:
+          - button "Saudação do assistente ao usuário" [ref=e87]:
+            - generic [ref=e88]: Saudação do assistente ao usuário
+          - button "More options" [ref=e89]:
+            - img
+            - generic [ref=e90]: More options
+        - generic [ref=e91]:
+          - button "Solicitação de Nome Completo e Email para Identificação do Atendimento" [ref=e92]:
+            - generic [ref=e93]: Solicitação de Nome Completo e Email para Identificação do Atendimento
+          - button "More options" [ref=e94]:
+            - img
+            - generic [ref=e95]: More options
+        - generic [ref=e96]:
+          - button "Saudação ao usuário no atendimento (Olá Felipe Souza)" [ref=e97]:
+            - generic [ref=e98]: Saudação ao usuário no atendimento (Olá Felipe Souza)
+          - button "More options" [ref=e99]:
+            - img
+            - generic [ref=e100]: More options
+        - generic [ref=e101]:
+          - button "Saudação e atendimento inicial ao usuário" [ref=e102]:
+            - generic [ref=e103]: Saudação e atendimento inicial ao usuário
+          - button "More options" [ref=e104]:
+            - img
+            - generic [ref=e105]: More options
+        - generic [ref=e106]:
+          - button "Cumprimento Inicial do Assistente ao Usuário" [ref=e107]:
+            - generic [ref=e108]: Cumprimento Inicial do Assistente ao Usuário
+          - button "More options" [ref=e109]:
+            - img
+            - generic [ref=e110]: More options
+        - generic [ref=e111]:
+          - button "Coleta de Nome e Email para Iniciar o Atendimento" [ref=e112]:
+            - generic [ref=e113]: Coleta de Nome e Email para Iniciar o Atendimento
+          - button "More options" [ref=e114]:
+            - img
+            - generic [ref=e115]: More options
+        - generic [ref=e116]:
+          - button "O que a IA pode fazer no atendimento ao cliente" [ref=e117]:
+            - generic [ref=e118]: O que a IA pode fazer no atendimento ao cliente
+          - button "More options" [ref=e119]:
+            - img
+            - generic [ref=e120]: More options
+        - generic [ref=e121]:
+          - button "Saudação e Pergunta Inicial para o Usuário" [ref=e122]:
+            - generic [ref=e123]: Saudação e Pergunta Inicial para o Usuário
+          - button "More options" [ref=e124]:
+            - img
+            - generic [ref=e125]: More options
+        - generic [ref=e126]:
+          - button "Solicitação de Nome e E-mail para Identificação do Cadastro" [ref=e127]:
+            - generic [ref=e128]: Solicitação de Nome e E-mail para Identificação do Cadastro
+          - button "More options" [ref=e129]:
+            - img
+            - generic [ref=e130]: More options
+        - generic [ref=e131]:
+          - button "Solicitação de Faturas Atrasadas" [ref=e132]:
+            - generic [ref=e133]: Solicitação de Faturas Atrasadas
+          - button "More options" [ref=e134]:
+            - img
+            - generic [ref=e135]: More options
+        - generic [ref=e136]:
+          - button "Solicitação de Nome e E-mail para Atendimento" [ref=e137]:
+            - generic [ref=e138]: Solicitação de Nome e E-mail para Atendimento
+          - button "More options" [ref=e139]:
+            - img
+            - generic [ref=e140]: More options
+        - generic [ref=e141]:
+          - button "Solicitação de Nome e Email para Dar Continuidade ao Atendimento" [ref=e142]:
+            - generic [ref=e143]: Solicitação de Nome e Email para Dar Continuidade ao Atendimento
+          - button "More options" [ref=e144]:
+            - img
+            - generic [ref=e145]: More options
+        - generic [ref=e146]:
+          - button "Solicitação de Nome e E-mail para Iniciar o Atendimento" [ref=e147]:
+            - generic [ref=e148]: Solicitação de Nome e E-mail para Iniciar o Atendimento
+          - button "More options" [ref=e149]:
+            - img
+            - generic [ref=e150]: More options
+      - button "Toggle Sidebar" [ref=e32]
+      - list [ref=e34]:
+        - listitem [ref=e35]:
+          - link "GitHub View Source" [ref=e36] [cursor=pointer]:
+            - /url: https://github.com/assistant-ui/assistant-ui
+            - img [ref=e38]
+            - generic [ref=e40]:
+              - generic [ref=e41]: GitHub
+              - generic [ref=e42]: View Source
+    - main [ref=e43]:
+      - generic [ref=e44]:
+        - button "Toggle Sidebar" [ref=e45]:
+          - img
+          - generic [ref=e46]: Toggle Sidebar
+        - navigation "breadcrumb" [ref=e47]:
+          - list [ref=e48]:
+            - listitem [ref=e49]:
+              - link "Build Your Own ChatGPT UX" [ref=e50] [cursor=pointer]:
+                - /url: https://www.assistant-ui.com/docs/getting-started
+            - listitem [ref=e51]:
+              - img [ref=e52]
+            - listitem [ref=e54]:
+              - link "Starter Template" [disabled] [ref=e55]
+      - generic [ref=e59]:
+        - generic [ref=e151]:
+          - paragraph [ref=e155]: Olá
+          - paragraph [ref=e159]: Olá Felipe Souza, o que você deseja hoje?
+          - paragraph [ref=e164]: quero a lista de faturas em atraso
+          - paragraph [ref=e168]: Claro, Felipe Souza. Vou verificar suas faturas em atraso.
+          - paragraph [ref=e173]: e ai, vai verificar?
+          - generic [ref=e176]:
+            - paragraph [ref=e177]: Claro — para eu consultar, sua autorização LGPD já está válida, então vou prosseguir.
+            - paragraph [ref=e178]: Se quiser, posso buscar agora a lista de faturas em atraso.
+          - paragraph [ref=e183]: sim
+          - generic [ref=e185]:
+            - button "1 tool call" [ref=e188]:
+              - generic [ref=e189]: 1 tool call
+              - img [ref=e190]
+            - generic [ref=e192]:
+              - paragraph [ref=e193]: "Segue a lista de faturas em atraso:"
+              - list [ref=e194]:
+                - listitem [ref=e195]: Mensalidade Março/2026 — R$ 149,90 — vencimento em Tue Mar 10
+                - listitem [ref=e196]: Mensalidade Abril/2026 — R$ 149,90 — vencimento em Fri Apr 10
+                - listitem [ref=e197]: Mensalidade Maio/2026 — R$ 149,90 — vencimento em Sun May 10
+              - paragraph [ref=e198]: Se quiser, também posso listar todas as faturas ou separar as pagas e as em atraso.
+          - paragraph [ref=e203]: e as que estão em dia?
+          - generic [ref=e204]:
+            - generic [ref=e206]:
+              - paragraph [ref=e207]: "As faturas em dia são:"
+              - list [ref=e208]:
+                - listitem [ref=e209]: Mensalidade Janeiro/2026 — R$ 149,90 — paga em Thu Jan 08
+                - listitem [ref=e210]: Mensalidade Fevereiro/2026 — R$ 149,90 — paga em Wed Feb 11
+              - paragraph [ref=e211]: Se quiser, posso organizar tudo em uma tabela completa.
+            - generic [ref=e213]:
+              - button "Copy" [ref=e214]:
+                - img
+                - generic [ref=e215]: Copy
+              - button "Refresh" [ref=e216]:
+                - img
+                - generic [ref=e217]: Refresh
+              - button "More" [ref=e218]:
+                - img
+                - generic [ref=e219]: More
+        - generic [ref=e62]:
+          - textbox "Message input" [ref=e63]:
+            - /placeholder: Send a message...
+          - generic [ref=e64]:
+            - button "Add Attachment" [ref=e65]:
+              - img
+              - generic [ref=e66]: Add Attachment
+            - button "Send message" [disabled]:
+              - img
+              - generic: Send message
+  - button "Open Next.js Dev Tools" [ref=e72] [cursor=pointer]:
+    - img [ref=e73]
+  - alert [ref=e220]

@@ -1,0 +1,54 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e6]:
+      - list [ref=e9]:
+        - listitem [ref=e10]:
+          - link "assistant-ui" [ref=e11] [cursor=pointer]:
+            - /url: https://assistant-ui.com
+            - img [ref=e13]
+            - generic [ref=e17]: assistant-ui
+      - generic [ref=e19]:
+        - button "New Thread" [ref=e20]:
+          - img
+          - text: New Thread
+        - generic [ref=e21]:
+          - status "Loading threads" [ref=e22]
+          - status "Loading threads" [ref=e24]
+          - status "Loading threads" [ref=e26]
+          - status "Loading threads" [ref=e28]
+          - status "Loading threads" [ref=e30]
+      - button "Toggle Sidebar" [ref=e32]
+      - list [ref=e34]:
+        - listitem [ref=e35]:
+          - link "GitHub View Source" [ref=e36] [cursor=pointer]:
+            - /url: https://github.com/assistant-ui/assistant-ui
+            - img [ref=e38]
+            - generic [ref=e40]:
+              - generic [ref=e41]: GitHub
+              - generic [ref=e42]: View Source
+    - main [ref=e43]:
+      - generic [ref=e44]:
+        - button "Toggle Sidebar" [ref=e45]:
+          - img
+          - generic [ref=e46]: Toggle Sidebar
+        - navigation "breadcrumb" [ref=e47]:
+          - list [ref=e48]:
+            - listitem [ref=e49]:
+              - link "Build Your Own ChatGPT UX" [ref=e50] [cursor=pointer]:
+                - /url: https://www.assistant-ui.com/docs/getting-started
+            - listitem [ref=e51]:
+              - img [ref=e52]
+            - listitem [ref=e54]:
+              - link "Starter Template" [disabled] [ref=e55]
+      - generic [ref=e62]:
+        - textbox "Message input" [ref=e63]:
+          - /placeholder: Send a message...
+        - generic [ref=e64]:
+          - button "Add Attachment" [ref=e65]:
+            - img
+            - generic [ref=e66]: Add Attachment
+          - button "Send message" [disabled]:
+            - img
+            - generic: Send message
+  - button "Open Next.js Dev Tools" [ref=e72] [cursor=pointer]:
+    - img [ref=e73]

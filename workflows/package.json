@@ -1,0 +1,25 @@
+{
+  "name": "programming-books-rag",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "mastra dev",
+    "scrape": "bun run scripts/scrape-books.ts",
+    "build": "mastra build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@mastra/core": "^1.24.1",
+    "@mastra/libsql": "^1.8.0",
+    "@mastra/rag": "^2.2.0",
+    "ai": "^6.0.159",
+    "slugify": "^1.6.9",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.13",
+    "@types/node": "^25.5.0",
+    "mastra": "^1.6.0",
+    "typescript": "^6.0.3"
+  }
+}
